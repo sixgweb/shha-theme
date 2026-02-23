@@ -1,0 +1,8 @@
+{
+    "name": "sixgweb/shha-theme",
+    "type": "october-theme",
+    "description": "SHHA",
+    "require": {
+        "composer/installers": "~1.0"
+    }
+}
